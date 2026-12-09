@@ -7,7 +7,7 @@ An open-source native Android wrapper for [Google AI Studio Apps](https://aistud
 
 <p align="center">
   <a href="https://github.com/smartworldarafath/Google-Ai-Studio/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Google-Ai-Studio/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Google-Ai-Studio/"><img src="https://hits.sh/github.com/smartworldarafath/Google-Ai-Studio.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Google-Ai-Studio/graphs/traffic"><img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/visits/Google-Ai-Studio.svg" alt="Total Visits" /></a>
   <a href="https://github.com/smartworldarafath/Google-Ai-Studio/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Google-Ai-Studio?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
 </p>
 
